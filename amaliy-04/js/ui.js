@@ -144,3 +144,21 @@ if (forma) {
         }
     });
 }
+// ---------- Tungi rejim (tanlov localStorage da saqlanadi) ----------
+const temaTugma = document.getElementById("temaTugma");
+
+if (temaTugma) {
+    // Sahifa ochilganda saqlangan tanlovni tiklash
+    if (localStorage.getItem("tema") === "tungi") {
+        document.body.classList.add("tungi");
+        temaTugma.textContent = "Kunduzgi rejim";
+    }
+
+    temaTugma.addEventListener("click", () => {
+        document.body.classList.toggle("tungi");
+        const tungiMi = document.body.classList.contains("tungi");
+
+        localStorage.setItem("tema", tungiMi ? "tungi" : "kunduzgi");
+        temaTugma.textContent = tungiMi ? "Kunduzgi rejim" : "Tungi rejim";
+    });
+}

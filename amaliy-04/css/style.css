@@ -238,3 +238,39 @@ footer {
     color: #155724;
     border-radius: 5px;
 }
+.tema-tugma {
+    margin-top: 10px;
+    padding: 8px 16px;
+    background-color: #d4a017;
+    color: #1f2933;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+body.tungi {
+    background-color: #121212;
+    color: #e6e6e6;
+}
+
+body.tungi .karta,
+body.tungi .forma-quti,
+body.tungi .statistika,
+body.tungi .modal-oyna {
+    background-color: #1e1e1e;
+    color: #e6e6e6;
+}
+
+body.tungi h2,
+body.tungi h3 {
+    color: #f0c040;
+}
+
+body.tungi input,
+body.tungi select,
+body.tungi textarea {
+    background-color: #2a2a2a;
+    color: #e6e6e6;
+    border: 1px solid #555;
+}
