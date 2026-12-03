@@ -22,53 +22,17 @@
     <!-- Asosiy qism -->
     <main>
         <section class="statistika">
-    <h2>Statistika</h2>
-    <p>Jami xizmatlar: <span id="jami"></span></p>
-    <p>O'rtacha narx: <span id="ortacha"></span> so'm</p>
-    <p>Eng qimmat xizmat: <span id="engQimmat"></span></p>
-</section>
-        <section>
-            <h2>Xizmatlar narxlari jadvali</h2>
-            <p>Bizning sartaroshxonada ko'rsatiladigan asosiy xizmat turlari va ularning narxlari bilan tanishing:</p>
+            <h2>Statistika</h2>
+            <p>Jami xizmatlar: <span id="jami"></span></p>
+            <p>O'rtacha narx: <span id="ortacha"></span> so'm</p>
+            <p>Eng qimmat xizmat: <span id="engQimmat"></span></p>
+        </section>
 
-            <!-- Talab qilingan jadval: 5 qator, 3 ustun, colspan va rowspan bilan -->
-            <table border="1" cellpadding="10" cellspacing="0" style="width:100%; border-collapse: collapse; margin-top: 20px;">
-                <caption><strong>Sartaroshxona narxlar ro'yxati</strong></caption>
-                <thead>
-                    <tr style="background-color: #1f2933; color: white;">
-                        <th>T/r</th>
-                        <th>Xizmat nomi</th>
-                        <th>Narxi</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>1</td>
-                        <td>Soch olish (Kattalar uchun)</td>
-                        <td>40 000 so'm</td>
-                    </tr>
-                    <tr>
-                        <td>2</td>
-                        <td>Soqol olish va tartibga keltirish</td>
-                        <td>25 000 so'm</td>
-                    </tr>
-                    <tr>
-                        <!-- rowspan misoli (2 qatorni birlashtiradi) -->
-                        <td rowspan="2">3</td>
-                        <td>Kompleks xizmat: Soch + Soqol</td>
-                        <td>60 000 so'm</td>
-                    </tr>
-                    <tr>
-                        <td>Bolalar soch olishi (7 yoshgacha)</td>
-                        <td>30 000 so'm</td>
-                    </tr>
-                    <tr>
-                        <!-- colspan misoli (2 ustunni birlashtiradi) -->
-                        <td colspan="2" style="text-align: right;"><strong>Maxsus chegirmali umumiy paket:</strong></td>
-                        <td><strong>80 000 so'm</strong></td>
-                    </tr>
-                </tbody>
-            </table>
+        <section>
+            <h2>Bizning xizmatlar</h2>
+            <p>Ko'rsatilmoqda: <span id="soni"></span> ta</p>
+            <div id="konteyner"></div>
+            <p id="bosh" hidden>Hech narsa topilmadi</p>
         </section>
 
         <section style="margin-top: 30px;">
@@ -83,6 +47,7 @@
             </article>
         </section>
     </main>
+
     <script src="js/data.js"></script>
     <script src="js/katalog.js"></script>
 </body>
