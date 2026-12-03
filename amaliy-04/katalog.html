@@ -31,6 +31,25 @@
         <section>
             <h2>Bizning xizmatlar</h2>
             <p>Ko'rsatilmoqda: <span id="soni"></span> ta</p>
+                        <div class="boshqaruv">
+                <input type="text" id="qidiruv" placeholder="Xizmat nomini qidiring..." aria-label="Qidiruv">
+
+                <select id="kategoriya" aria-label="Kategoriya">
+                    <option value="hammasi">Barcha kategoriyalar</option>
+                    <option value="soch">Soch</option>
+                    <option value="soqol">Soqol</option>
+                    <option value="kompleks">Kompleks</option>
+                    <option value="bolalar">Bolalar</option>
+                    <option value="parvarish">Parvarish</option>
+                </select>
+
+                <select id="saralash" aria-label="Saralash">
+                    <option value="standart">Saralash: standart</option>
+                    <option value="narx-osish">Narx: arzondan qimmatga</option>
+                    <option value="narx-kamayish">Narx: qimmatdan arzonga</option>
+                    <option value="nom">Nom: alifbo tartibida</option>
+                </select>
+            </div>
             <div id="konteyner"></div>
             <p id="bosh" hidden>Hech narsa topilmadi</p>
         </section>

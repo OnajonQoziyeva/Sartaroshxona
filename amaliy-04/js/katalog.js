@@ -53,3 +53,36 @@ function chiqar(royxat) {
 }
 
 chiqar(xizmatlar);
+// ---------- Qidiruv, filtr va saralash ----------
+const qidiruv = document.getElementById("qidiruv");
+const kategoriya = document.getElementById("kategoriya");
+const saralash = document.getElementById("saralash");
+
+function yangila() {
+    const soz = qidiruv.value.trim().toLowerCase();
+    const tanlanganKategoriya = kategoriya.value;
+    const tartib = saralash.value;
+
+    // 1) Qidiruv va kategoriya bo'yicha filtrlash
+    const natija = xizmatlar.filter(x => {
+        const nomMos = x.nomi.toLowerCase().includes(soz);
+        const kategoriyaMos = tanlanganKategoriya === "hammasi" || x.kategoriya === tanlanganKategoriya;
+        return nomMos && kategoriyaMos;
+    });
+
+    // 2) Saralash
+    if (tartib === "narx-osish") {
+        natija.sort((a, b) => a.narx - b.narx);
+    } else if (tartib === "narx-kamayish") {
+        natija.sort((a, b) => b.narx - a.narx);
+    } else if (tartib === "nom") {
+        natija.sort((a, b) => a.nomi.localeCompare(b.nomi, "uz"));
+    }
+
+    // 3) Natijani chiqarish
+    chiqar(natija);
+}
+
+qidiruv.addEventListener("input", yangila);
+kategoriya.addEventListener("change", yangila);
+saralash.addEventListener("change", yangila);

@@ -173,3 +173,15 @@ footer {
     height: 160px;
     object-fit: cover;
 }
+.boshqaruv {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin: 15px 0;
+}
+
+.boshqaruv input,
+.boshqaruv select {
+    padding: 8px;
+    font-size: 16px;
+}
