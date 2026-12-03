@@ -25,27 +25,30 @@
             <h2>Navbatga yozilish formasi</h2>
             <p>Iltimos, ma'lumotlaringizni to'liq kiriting:</p>
 
-            <form action="#" method="post" class="forma-quti">
-                
-                <!-- 1. Ism (text, required) -->
+            <form id="navbatForma" action="#" method="post" class="forma-quti" novalidate>
+
+                <!-- 1. Ism -->
                 <div class="forma-guruh">
                     <label for="ism">Ismingiz va familiyangiz:</label>
-                    <input type="text" id="ism" name="ism" placeholder="Masalan: Ali Valiyev" required>
+                    <input type="text" id="ism" name="ism" placeholder="Masalan: Ali Valiyev">
+                    <small class="xato" id="ismXato"></small>
                 </div>
 
-                <!-- 2. Telefon (tel, pattern, required) -->
+                <!-- 2. Telefon -->
                 <div class="forma-guruh">
                     <label for="telefon">Telefon raqamingiz (+998XXXXXXXXX):</label>
-                    <input type="tel" id="telefon" name="telefon" placeholder="+998901234567" pattern="\+998[0-9]{9}" required>
+                    <input type="tel" id="telefon" name="telefon" placeholder="+998901234567">
+                    <small class="xato" id="telefonXato"></small>
                 </div>
 
-                <!-- 3. Email (email) -->
+                <!-- 3. Email -->
                 <div class="forma-guruh">
                     <label for="email">Elektron pochta (ixtiyoriy):</label>
                     <input type="email" id="email" name="email" placeholder="misol@gmail.com">
+                    <small class="xato" id="emailXato"></small>
                 </div>
 
-                <!-- 4. Xizmat turi (select) -->
+                <!-- 4. Xizmat turi -->
                 <div class="forma-guruh">
                     <label for="xizmat">Xizmat turini tanlang:</label>
                     <select id="xizmat" name="xizmat">
@@ -56,7 +59,7 @@
                     </select>
                 </div>
 
-                <!-- 5. Usta (radio guruh fieldset/legend bilan) -->
+                <!-- 5. Usta -->
                 <fieldset class="forma-guruh">
                     <legend>Ustani tanlang:</legend>
                     <label><input type="radio" name="usta" value="jasur" checked> Jasur usta</label>
@@ -64,36 +67,43 @@
                     <label><input type="radio" name="usta" value="istalgan"> Farqi yo'q (Istalgan usta)</label>
                 </fieldset>
 
-                <!-- 6. Sana (date, required) -->
+                <!-- 6. Sana -->
                 <div class="forma-guruh">
                     <label for="sana">Tashrif sanasi:</label>
-                    <input type="date" id="sana" name="sana" required>
+                    <input type="date" id="sana" name="sana">
+                    <small class="xato" id="sanaXato"></small>
                 </div>
 
-                <!-- 7. Vaqt (time) -->
+                <!-- 7. Vaqt -->
                 <div class="forma-guruh">
                     <label for="vaqt">Tashrif vaqti:</label>
                     <input type="time" id="vaqt" name="vaqt">
                 </div>
 
-                <!-- 8. Izoh (textarea) -->
+                <!-- 8. Izoh -->
                 <div class="forma-guruh">
-                    <label for="izoh">Qo'shimcha istaklaringiz:</label>
+                    <label for="izoh">Qo'shimcha istaklaringiz (200 belgigacha):</label>
                     <textarea id="izoh" name="izoh" rows="4" placeholder="Uslub yoki boshqa takliflar..."></textarea>
+                    <small class="xato" id="izohXato"></small>
                 </div>
 
-                <!-- 9. Qoidalar (checkbox) -->
+                <!-- 9. Qoidalar -->
                 <div class="forma-guruh">
                     <label>
-                        <input type="checkbox" name="qoidalar" required> Qoidalarga roziman
+                        <input type="checkbox" id="qoidalar" name="qoidalar"> Qoidalarga roziman
                     </label>
+                    <small class="xato" id="qoidalarXato"></small>
                 </div>
 
                 <!-- Yuborish tugmasi -->
                 <button type="submit" class="tugma">Yozilishni tasdiqlash</button>
+
+                <!-- Muvaffaqiyat xabari -->
+                <p id="muvaffaqiyat" class="muvaffaqiyat" hidden></p>
             </form>
         </section>
     </main>
 
+    <script src="js/ui.js"></script>
 </body>
 </html>

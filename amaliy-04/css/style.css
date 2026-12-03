@@ -225,3 +225,16 @@ footer {
     font-size: 28px;
     cursor: pointer;
 }
+.xato {
+    display: block;
+    color: #c0392b;
+    min-height: 1.2em;
+}
+
+.muvaffaqiyat {
+    margin-top: 15px;
+    padding: 10px;
+    background-color: #d4edda;
+    color: #155724;
+    border-radius: 5px;
+}
