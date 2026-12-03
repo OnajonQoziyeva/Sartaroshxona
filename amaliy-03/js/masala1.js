@@ -1,5 +1,5 @@
 // 1-masala. faktorial(n) — n! ni hisoblash
-// Yechim: natija 1 dan boshlanadi, 1 dan n gacha har bir sonni natijaga ko'paytirib boraman.
+// Yechim: natija 1 dan boshlanadi, 1 dan n gacha har bir sonni natijaga ko'paytirib boramiz.
 function faktorial(n) {
     let natija = 1;
     for (let i = 1; i <= n; i++) {
