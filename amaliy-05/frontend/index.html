@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xizmatlar - Kallavoy</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Kallavoy Sartaroshxonasi</h1>
+        <nav>
+            <a href="index.html">Xizmatlar</a>
+            <a href="api-sahifa.html">Tashqi API</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Xizmatlar katalogi: ma'lumot o'z API'dan (http://localhost:3000) keladi -->
+        <section>
+            <h2>Bizning xizmatlar</h2>
+            <p id="holat" class="holat"></p>
+
+            <div class="boshqaruv">
+                <input type="text" id="qidiruv" placeholder="Xizmat nomini qidiring..." aria-label="Qidiruv">
+
+                <select id="kategoriya" aria-label="Kategoriya">
+                    <option value="hammasi">Barcha kategoriyalar</option>
+                    <option value="soch">Soch</option>
+                    <option value="soqol">Soqol</option>
+                    <option value="kompleks">Kompleks</option>
+                    <option value="bolalar">Bolalar</option>
+                    <option value="parvarish">Parvarish</option>
+                </select>
+
+                <select id="saralash" aria-label="Saralash">
+                    <option value="standart">Saralash: standart</option>
+                    <option value="narx-osish">Narx: arzondan qimmatga</option>
+                    <option value="narx-kamayish">Narx: qimmatdan arzonga</option>
+                    <option value="nom">Nom: alifbo tartibida</option>
+                </select>
+            </div>
+
+            <p>Ko'rsatilmoqda: <span id="soni">0</span> ta</p>
+            <div id="konteyner" class="kartalar"></div>
+            <p id="bosh" hidden>Hech narsa topilmadi</p>
+        </section>
+
+        <!-- Yangi xizmat qo'shish: POST so'rov -->
+        <section>
+            <h2>Yangi xizmat qo'shish</h2>
+            <form id="qoshishForma" class="forma-quti" novalidate>
+                <label for="fNomi">Xizmat nomi:</label>
+                <input type="text" id="fNomi" placeholder="Masalan: Soch tuzatish">
+
+                <label for="fKategoriya">Kategoriya:</label>
+                <select id="fKategoriya">
+                    <option value="soch">Soch</option>
+                    <option value="soqol">Soqol</option>
+                    <option value="kompleks">Kompleks</option>
+                    <option value="bolalar">Bolalar</option>
+                    <option value="parvarish">Parvarish</option>
+                </select>
+
+                <label for="fNarx">Narxi (so'm):</label>
+                <input type="number" id="fNarx" placeholder="40000">
+
+                <label for="fDavomiylik">Davomiyligi (daqiqa, ixtiyoriy):</label>
+                <input type="number" id="fDavomiylik" placeholder="30">
+
+                <label for="fRasm">Rasm:</label>
+                <select id="fRasm">
+                    <option value="rasmlar/sochOl.jpg">Soch olish</option>
+                    <option value="rasmlar/soqol.jpg">Soqol</option>
+                    <option value="rasmlar/bolalar.jpg">Bolalar</option>
+                    <option value="rasmlar/sochBoyash.jpg">Soch bo'yash</option>
+                </select>
+
+                <label class="belgi">
+                    <input type="checkbox" id="fMavjud" checked> Hozir mavjud
+                </label>
+
+                <button type="submit" class="tugma">Qo'shish</button>
+                <p id="formaXabar" class="xabar"></p>
+            </form>
+        </section>
+    </main>
+
+    <script src="js/katalog.js"></script>
+</body>
+</html>

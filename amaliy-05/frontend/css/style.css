@@ -1,0 +1,194 @@
+/* frontend/css/style.css */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    margin: 0;
+    line-height: 1.5;
+}
+
+/* Yuqori qism */
+header {
+    background-color: #1f2933;
+    padding: 15px;
+    text-align: center;
+}
+
+header h1 {
+    color: #d4a017;
+    margin: 0 0 10px 0;
+}
+
+nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #f0c040;
+}
+
+/* Asosiy qism */
+main {
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+section {
+    margin-bottom: 35px;
+}
+
+h2 {
+    color: #1f2933;
+}
+
+/* Qidiruv, filtr, saralash */
+.boshqaruv {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin: 15px 0;
+}
+
+input, select, textarea {
+    padding: 8px;
+    font-size: 16px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+}
+
+/* Kartalar */
+.kartalar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.karta {
+    background-color: white;
+    flex: 1 1 200px;
+    max-width: 260px;
+    padding: 15px;
+    border-top: 5px solid #d4a017;
+    border-radius: 5px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.karta img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.karta h3 {
+    margin: 10px 0 5px 0;
+    color: #1f2933;
+}
+
+.karta p {
+    margin: 4px 0;
+}
+
+.narx {
+    color: #b8860b;
+    font-weight: bold;
+}
+
+/* Tugmalar */
+.tugma {
+    background-color: #d4a017;
+    color: #1f2933;
+    font-weight: bold;
+    padding: 10px 22px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.tugma:hover {
+    background-color: #f0c040;
+}
+
+.tugma:disabled {
+    background-color: #bbb;
+    cursor: not-allowed;
+}
+
+.ochirish-tugma {
+    margin-top: 8px;
+    background-color: #c0392b;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 8px 14px;
+    cursor: pointer;
+}
+
+.ochirish-tugma:hover {
+    background-color: #e74c3c;
+}
+
+.ochirish-tugma:disabled {
+    background-color: #bbb;
+    cursor: not-allowed;
+}
+
+/* Forma */
+.forma-quti {
+    background-color: white;
+    max-width: 500px;
+    padding: 20px;
+    border-top: 5px solid #d4a017;
+    border-radius: 5px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.forma-quti label {
+    display: block;
+    font-weight: bold;
+    margin: 12px 0 4px 0;
+}
+
+.forma-quti input[type="text"],
+.forma-quti input[type="number"],
+.forma-quti select {
+    width: 100%;
+}
+
+.forma-quti .belgi {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.forma-quti .tugma {
+    margin-top: 18px;
+}
+
+/* Holat va xabarlar */
+.holat {
+    min-height: 1.5em;
+}
+
+.xabar {
+    margin-top: 12px;
+    min-height: 1.5em;
+}
+
+.xato {
+    color: #c0392b;
+}
+
+.togri {
+    color: #155724;
+}
