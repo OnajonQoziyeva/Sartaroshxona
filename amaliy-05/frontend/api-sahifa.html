@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tashqi API - Kallavoy</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Kallavoy Sartaroshxonasi</h1>
+        <nav>
+            <a href="index.html">Xizmatlar</a>
+            <a href="api-sahifa.html">Tashqi API</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Davlat haqida ma'lumot (REST Countries API)</h2>
+            <p>Davlat nomini inglizcha yozing (masalan: Uzbekistan, Germany, Japan):</p>
+
+            <form id="qidiruvForma" class="boshqaruv" novalidate>
+                <input type="text" id="nom" placeholder="Masalan: Uzbekistan" aria-label="Davlat nomi">
+                <button type="submit" id="qidirTugma" class="tugma">Qidirish</button>
+            </form>
+
+            <p id="holat" class="holat"></p>
+            <div id="natija" class="kartalar"></div>
+        </section>
+    </main>
+
+    <script src="js/tashqi-api.js"></script>
+</body>
+</html>
